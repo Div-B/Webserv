@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Upload File (Python CGI)</h2>
+  <form action="/cgi-bin/fileUpload.py" method="post" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <input type="submit" value="Upload">
+  </form>
+  <h2>Test GET</h2>
+  <form action="/cgi-bin/fileUpload.py" method="get">
+    <label for="name">Enter your name: </label>
+    <input type="text" name="name" id="name">
+    <input type="submit" value="Click me!">
+  </form>
+</body>
+</html>
